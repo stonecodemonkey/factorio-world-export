@@ -1,0 +1,9 @@
+{
+  "name": "world-export",
+  "version": "1.0.0",
+  "title": "World export",
+  "author": "stonecodemonkey",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"],
+  "description": "A shortcut button that writes this save's train stops and limits, train groups, interrupts, logistic groups, research, recipes, qualities, planets and platforms to a JSON file, for blueprint tools outside the game. Read-only."
+}

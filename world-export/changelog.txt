@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-29
+  Features:
+    - "Export world" shortcut button writes script-output/world-export/<save>.json.
+    - Exports train stops with their limits, train groups with their schedules, interrupts with their conditions and targets, logistic groups with their items, and research.
+    - Exports the recipes and quality levels you have unlocked, the planets you have found and your space platforms.
+    - The file is named after the map's ID, made from its seed, or after the "Save name" map setting if you fill it in.
