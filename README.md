@@ -32,7 +32,7 @@ Nothing. It changes nothing in the world and stores nothing beyond its own setti
 
 - Train groups and interrupts that no train uses are not in the file: the game gives mods no list of them.
 - Schedules of space platforms are not in the file, only the platforms' names and places.
-- Research without an end, such as mining productivity, is not in the file.
+- Research without an end, such as mining productivity, is not in the file, except how much artillery's range has grown.
 - Multiplayer hasn't been tried with real players yet. If something goes wrong there, please report it.
 
 Works with and without Space Age.

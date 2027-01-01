@@ -35,6 +35,7 @@ A program that watches several saves should tell them apart by `save.id` and `sa
 | `interrupts` | array | Interrupts, sorted by name. See below. |
 | `logistic_groups` | array | Logistic groups, sorted by kind, then name. See below. |
 | `research` | array of string | Researched technologies. See below. |
+| `artillery_range_modifier` | number, *optional* | How much research adds to artillery's range. See below. Left out by World export 1.0.0. |
 | `recipes` | array of string | Unlocked recipes. See below. |
 | `qualities` | array of string | Unlocked quality levels. See below. |
 | `space_locations` | array | Planets and other places found. See below. |
@@ -153,6 +154,10 @@ Each entry of `items`:
 ## `research`
 
 The names of every technology the player's team has researched, sorted, for example `["automation", "logistics"]`. Some technologies come in steps with their own names, for example `"mining-productivity-2"`. Technologies that can be researched without end, such as the last step of mining productivity, are never in the list, because the game never counts them as finished.
+
+## `artillery_range_modifier`
+
+How much the team's research has added to artillery's range, as a part of the base range: `0` with no research, `0.9` after three levels of 30%. An artillery turret of normal quality then reaches 224 × (1 + 0.9) = 425.6 tiles. The smallest range doesn't change. New in World export 1.1.0; a file without it says nothing about the research.
 
 ## `recipes`
 

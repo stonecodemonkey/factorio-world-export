@@ -16,7 +16,7 @@
   - **Train groups:** each group name, how many trains are in it, and its schedule: the stations in order, with their wait conditions.
   - **Interrupts:** each interrupt name, its conditions, whether it may run inside another interrupt, and its targets: the stations it sends trains to, with the wait conditions at each.
   - **Logistic groups:** each group name, its kind (the game has two: for requests with trash, and for roboports), and its items with their quality and amounts.
-  - **Research:** the names of the technologies the player's team has researched.
+  - **Research:** the names of the technologies the player's team has researched, and how much research has added to artillery's range (1.1.0).
   - **Recipes and quality levels** the team has unlocked. Recipes the game hides from its own lists are left out.
   - **Planets and other places in space** the team has found, and its **space platforms** with the place each one is at.
 - The exact layout is written in `docs/export-format.md`, with an example. Any change to the layout raises its version number.
@@ -82,7 +82,7 @@ Answered by Factorio 2.1.28, with and without Space Age, unless noted.
 - Factorio doesn't tell mods the name of the save file. The save's ID or the "Save name" setting stands in for it.
 - Saves of the same map have the same ID, and write to the same file until one gets its own "Save name".
 - Train groups and interrupts that no train uses are not in the file. The game gives mods no list of them.
-- Research without an end (mining productivity and other infinite technologies) is not in the file, nor the level it has reached: the game never counts it as finished.
+- Research without an end (mining productivity and other infinite technologies) is not in the file, nor the level it has reached: the game never counts it as finished. The one exception is how much artillery's range has grown (1.1.0).
 - Two games started from the same map seed have the same ID.
 - The 50 ms target in section 5 is missed by up to 12 ms at that size, and bases with very many logistic groups weren't measured.
 - The file is a snapshot. It is up to date only until the next change in the game; press the button again to refresh it.
@@ -96,3 +96,4 @@ Answered by Factorio 2.1.28, with and without Space Age, unless noted.
 - **2026-12-29:** milestones 1 to 5 are built. Their tests pass in a hidden game, with and without Space Age. 
 - **2026-12-29:** the person exported a real save (164 stops, 6 train groups, 5 interrupts, 64 logistic groups, 54 platforms), with and without a "Save name". The files were correct except for the import planets, fixed since. Their blueprint program hasn't read a file yet.
 - **2026-12-29:** the person tried the button in their own save: the picture is clear and there was no noticeable hitch. The last export has the right import planets, save name and ID.
+- **2027-01-01:** 1.1.0 adds `artillery_range_modifier`, for the turret ranges of the person's blueprint program. Its tests pass in a hidden game. Not released.

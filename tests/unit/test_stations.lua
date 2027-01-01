@@ -44,4 +44,14 @@ return {
       .. '"save":{"factorio_version":"2.1.28","id":"w-1-2","mod_version":"0.1.0","name":null,"tick":600},"space_locations":[],"space_platforms":[],'
       .. '"train_groups":[],"train_stops":[]}')
   end,
+  ["the document carries artillery's research as the game gives it"] = function()
+    local function with(modifier)
+      return export.document({
+        save = { id = "w-1-2", tick = 600, factorio_version = "2.1.28", mod_version = "1.1.0" },
+        artillery_range_modifier = modifier,
+      }).artillery_range_modifier
+    end
+    is(with(0.5), 0.5)
+    is(with(0), 0)
+  end,
 }

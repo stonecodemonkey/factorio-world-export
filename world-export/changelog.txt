@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 2027-01-01
+  Features:
+    - Exports how much research has added to artillery's range, so a blueprint tool can show the range you have.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-12-29
   Features:

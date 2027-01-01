@@ -67,6 +67,26 @@ return {
     end
     t.ok(tried > 0, "the game has research without an end")
   end,
+  ["the file has how much research adds to artillery's range"] = function(t)
+    local f = t.player.force
+    t.equal(read(t).artillery_range_modifier, 0)
+    -- By the technology itself, so the file is checked against what the player researches.
+    local tech
+    for _, v in pairs(f.technologies) do
+      for _, effect in pairs(v.prototype.effects) do
+        if effect.type == "artillery-range" and v.prototype.max_level > 1000 then tech = v end
+      end
+    end
+    t.ok(tech, "the game has a technology for artillery's range")
+    local before = tech.level
+    tech.level = before + 3
+    local added = f.artillery_range_modifier
+    t.ok(math.abs(added - 0.9) < 1e-9, "three levels add 0.9, not " .. added)
+    -- The game's own JSON reader can be off in the last digit.
+    t.ok(math.abs(read(t).artillery_range_modifier - added) < 1e-12, "the file has what the game has")
+    tech.level = before
+    t.equal(read(t).artillery_range_modifier, 0)
+  end,
   ["research lists what is researched, and only that"] = function(t)
     local f = t.player.force
     f.technologies["automation"].researched = true

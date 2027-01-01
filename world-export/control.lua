@@ -152,6 +152,7 @@ local function build(player)
     trains = read_trains(force),
     logistic_groups = read_logistic_groups(force),
     research = read_research(force),
+    artillery_range_modifier = force.artillery_range_modifier,
     recipes = read_recipes(force),
     qualities = read_qualities(force),
     space_locations = read_space_locations(force),

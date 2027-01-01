@@ -231,7 +231,7 @@ function export.space_platforms(platforms)
   return result
 end
 
--- world: { save, stops, trains, logistic_groups, research, recipes, qualities, space_locations, space_platforms }
+-- world: { save, stops, trains, logistic_groups, research, artillery_range_modifier, recipes, qualities, space_locations, space_platforms }
 function export.document(world)
   local save = world.save
   local groups, interrupts = export.trains(world.trains or {})
@@ -240,6 +240,7 @@ function export.document(world)
     interrupts = interrupts,
     logistic_groups = export.logistic_groups(world.logistic_groups or {}),
     research = export.sorted_names(world.research or {}),
+    artillery_range_modifier = world.artillery_range_modifier,
     recipes = export.sorted_names(world.recipes or {}),
     qualities = export.qualities(world.qualities or {}),
     space_locations = export.space_locations(world.space_locations or {}),
