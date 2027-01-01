@@ -27,6 +27,7 @@ If you play several saves, give each its own name in *Settings ▸ Mod settings 
 - Interrupts, with their conditions and targets.
 - Logistic groups, with their items.
 - Research, unlocked recipes and qualities, discovered planets, and your space platforms.
+- How much research has added to artillery's range.
 
 ### What it does to your save
 
